@@ -1,3 +1,7 @@
+// Validate environment variables before starting the dev server
+const { validateAndExit } = require('./envValidation');
+validateAndExit();
+
 const ddtracer = require('dd-trace');
 
 const initTracer = () => {
